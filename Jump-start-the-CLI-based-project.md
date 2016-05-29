@@ -1,0 +1,1 @@
+how to jump-start a CLI based project.
