@@ -4,11 +4,13 @@ The `cli` package really make it easy to code your command line handling program
 
 Yes! Use the code auto generation. It can make things even more simple. Run the following on command line and see for yourself:
 
-`go get github.com/go-easygen/easygen`
-`ls -l $GOPATH/bin`
-`export PATH=$PATH:$GOPATH/bin`
+```
+go get github.com/go-easygen/easygen
+ls -l $GOPATH/bin
+export PATH=$PATH:$GOPATH/bin
 
-`easygen $GOPATH/src/github.com/go-easygen/easygen/test/commandlineCLI`
+easygen $GOPATH/src/github.com/go-easygen/easygen/test/commandlineCLI
+```
 
 You should see the following Go code:
 
@@ -163,7 +165,7 @@ func publish(ctx *cli.Context) error {
 
 As you can see the skeleton of the program has been automatically generated. 
 
-So what's behind the scene of the "magic"? Take a look at the driving [Yaml file](https://github.com/go-easygen/easygen/blob/master/test/commandlineCLI.yaml), that's everything you specify to make the magic happen. I'm re-publish it below for your reference:
+So what's behind the scene of the "magic"? Take a look at the driving [Yaml file](https://github.com/go-easygen/easygen/blob/master/test/commandlineCLI.yaml), that's everything you specify to make the magic happen. I'm republishing it below for your reference:
 
 ```yaml
 # program name, name for the executable
@@ -282,8 +284,8 @@ Now, the question is, how it can help your own project. Assuming you have never 
 
 - Take a look at the above [Yaml file](https://github.com/go-easygen/easygen/blob/master/test/commandlineCLI.yaml) and see the generated Go code, and see their relationship.
 - Take a look at the [orginal finished Go code](https://github.com/mkideal/cli/tree/master/_examples/024-multi-command) that such code generation is for, and see what else you need to do to make it a working code.
-- The generated Go code was meant to be cut into each corresponding Go code files, e.g., the `main.go`, `build.go`, `install.go` and `publish.go` in the above [finished code](https://github.com/mkideal/cli/tree/master/_examples/024-multi-command)
-- At this point, you have a good starting point already, because the code skeleton are already in place. 
+- The generated Go code was meant to be cut into each corresponding Go code files, e.g., the `main.go`, `build.go`, `install.go` and `publish.go` as in the above [finished code](https://github.com/mkideal/cli/tree/master/_examples/024-multi-command)
+- At this point, you have a good starting point already, because the code skeletons are already in place. 
 
 This is for illustration only. However, for round-trip generation, I.e., you generate and use the generated code, and you find yourself need to add more options later, then such manual cut & paste (into each corresponding Go code) method will be flimsy. So what shall we do? 
 
@@ -291,3 +293,6 @@ This is for illustration only. However, for round-trip generation, I.e., you gen
 - I recommend removing all the repeating part, and the sample implementation part out. I.e., your own `build.go`, `install.go` and `publish.go` contains the true implementation, and use the code-gen to automatically generate all the declaration part. This way the automatically-generated code can always been overwritten (with the latest definition) without affecting your existing implementation.
 - For details on code automatic generation, refer to [easygen](https://github.com/go-easygen/easygen/) for all other information. Note that the code has been recently moved, and the document hasn't been updated yet. 
 
+For ideas, please discuss them here. For easygen code issue, please comment in the commit (e.g., [here](https://github.com/go-easygen/easygen/commit/5ff0df2338ca5cb9525f8bc5c6185bbe44094856)). 
+
+**Todo**, write how to deal with sub-sub comands. 
