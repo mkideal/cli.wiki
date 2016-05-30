@@ -35,7 +35,6 @@ var app = &cli.Register(&cli.Command{
 	Fn:   gogo,
 
 	NumArg:      cli.ExactN(1),
-	CanSubRoute: true,
 })
 
 type gogoT struct {
