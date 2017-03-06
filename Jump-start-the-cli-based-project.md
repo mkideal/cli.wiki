@@ -2,6 +2,8 @@ This wiki is on how to jump-start a `cli` based project.
 
 The `cli` package really make it easy to code your command line handling program, especially when you need to deal with sub commands like `apt-get`, `git` etc. Now, want to make it even simpler? 
 
+## Usage
+
 Yes! Use the code auto generation. It can make things even more simple. Run the following on command line and see for yourself:
 
 ```
@@ -11,6 +13,8 @@ export PATH=$PATH:$GOPATH/bin
 
 easygen $GOPATH/src/github.com/go-easygen/easygen/test/commandlineCLI
 ```
+
+## Result
 
 You should see the following Go code:
 
@@ -163,6 +167,8 @@ func publish(ctx *cli.Context) error {
 ```   
 
 As you can see the skeleton of the program has been automatically generated. 
+
+## Source
 
 So what's behind the scene of the "magic"? Take a look at the driving [Yaml file](https://github.com/go-easygen/easygen/blob/master/test/commandlineCLI.yaml), that's everything you specify to make the magic happen. I'm republishing it below for your reference:
 
