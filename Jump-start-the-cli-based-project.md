@@ -1,5 +1,7 @@
 This wiki is on how to jump-start a `cli` based project.
 
+**NOTE**, the latest version of this document can now be found [here](https://github.com/go-easygen/easygen/blob/master/cli-project.md) -- a new [cookbook section](https://github.com/go-easygen/easygen/blob/master/cli-project.md#cookbook) has been added. 
+
 The `cli` package really make it easy to code your command line handling program, especially when you need to deal with sub commands like `apt-get`, `git` etc. Now, want to make it even simpler? 
 
 ## Usage
