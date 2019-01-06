@@ -306,4 +306,21 @@ Note that, after the above writeup, the `commandlineCLI` has been renamed as `co
 
 For ideas, please discuss them here. For `easygen` code issue, please comment in the commit (e.g., [here](https://github.com/go-easygen/easygen/commit/5ff0df2338ca5cb9525f8bc5c6185bbe44094856)). 
 
-**Todo**, write how to deal with sub-sub commands. 
+## Real-life example
+
+The above, either `commandlineCLI` or `commandlineCLI-024` or `commandlineCLI-027`, are just simple examples.  
+For a true real-life example, take a look at
+
+https://github.com/suntong/dnstools/blob/master/cmd_tcping.go
+
+which ports the tcp ping functionality over from https://github.com/cloverstd/tcping/blob/master/main.go.
+
+Its initial scaffolding code version is [here](https://github.com/suntong/dnstools/commit/97fe53198edaccddcad5ceb859196e45bba7da0b#diff-f589600662782946b01acd7a0d6468a9), and you can see that [porting the tcp ping functionality over](https://github.com/suntong/dnstools/commit/314d87675c10a334d3110b78e8d712e7cd01ef26#diff-f589600662782946b01acd7a0d6468a9) is much simpler than coding https://github.com/cloverstd/tcping/blob/master/main.go from start manually. 
+
+The [cmd_tcping.go](https://github.com/suntong/dnstools/blob/master/cmd_tcping.go) also demonstrates the sample usages of the `github.com/mkideal/cli/clis` package. E.g.:
+
+- `clis.Verbose`
+- `clis.AbortOn`
+
+etc. 
+
