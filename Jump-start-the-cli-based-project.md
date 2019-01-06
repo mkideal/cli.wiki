@@ -315,7 +315,7 @@ https://github.com/suntong/dnstools/blob/master/cmd_tcping.go
 
 which ports the tcp ping functionality over from https://github.com/cloverstd/tcping/blob/master/main.go.
 
-Its initial scaffolding code version is [here](https://github.com/suntong/dnstools/commit/97fe53198edaccddcad5ceb859196e45bba7da0b#diff-f589600662782946b01acd7a0d6468a9), and you can see that [porting the tcp ping functionality over](https://github.com/suntong/dnstools/commit/314d87675c10a334d3110b78e8d712e7cd01ef26#diff-f589600662782946b01acd7a0d6468a9) is much simpler than coding https://github.com/cloverstd/tcping/blob/master/main.go from start manually. 
+Its initial scaffolding code version, generated automatically by `easygen`'s code-gen, is [here](https://github.com/suntong/dnstools/commit/97fe53198edaccddcad5ceb859196e45bba7da0b#diff-f589600662782946b01acd7a0d6468a9), and you can see that [porting the tcp ping functionality over](https://github.com/suntong/dnstools/commit/314d87675c10a334d3110b78e8d712e7cd01ef26#diff-f589600662782946b01acd7a0d6468a9) is much simpler than coding https://github.com/cloverstd/tcping/blob/master/main.go from start manually. 
 
 The [cmd_tcping.go](https://github.com/suntong/dnstools/blob/master/cmd_tcping.go) also demonstrates the sample usages of the `github.com/mkideal/cli/clis` package. E.g.:
 
